@@ -1,251 +1,153 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: "Pretendard", system-ui, -apple-system, sans-serif;
-  background: #f4f6f9;
-  color: #111827;
-  line-height: 1.55;
-}
-
-.wrap {
-  max-width: 860px;
+/* ===== 메인 페이지 (국내 여행지 추천) ===== */
+.page {
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 32px 20px 64px;
+  padding: 44px 24px 64px;
 }
 
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 20px;
-}
-
-.back-link {
-  text-decoration: none;
-  color: #6b7280;
-  font-weight: 600;
-  font-size: 0.95rem;
-}
-
-.back-link:hover {
+.page-title {
+  margin: 0 0 36px;
+  font-family: "Noto Sans KR", "Pretendard", sans-serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
   color: #111827;
+  text-align: center;
 }
 
-/* 기본(강릉) */
-.hero {
-  background: linear-gradient(135deg, #0f766e 0%, #0d9488 65%, #2dd4bf 100%);
-  color: #fff;
-  border-radius: 18px;
-  padding: 28px;
-  box-shadow: 0 12px 28px rgba(13, 148, 136, 0.18);
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
 }
 
-.tag {
-  display: inline-block;
-  background: rgba(255, 255, 255, 0.2);
-  padding: 4px 12px;
-  border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 600;
-  margin-bottom: 10px;
-}
-
-.hero h1 {
-  margin: 0 0 8px;
-  font-size: 1.85rem;
-}
-
-.hero p {
-  margin: 0;
-  opacity: 0.92;
-  font-size: 0.98rem;
-}
-
-.route-strip {
-  margin-top: 18px;
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 14px;
-  padding: 16px 20px;
-  font-size: 0.92rem;
-  color: #6b7280;
-  overflow-x: auto;
-  white-space: nowrap;
-}
-
-.route-strip strong {
-  color: #111827;
-  margin-right: 6px;
-}
-
-.timeline {
-  position: relative;
-  margin-top: 28px;
-  padding-left: 28px;
+.column {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 24px;
 }
 
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 9px;
-  top: 10px;
-  bottom: 10px;
-  width: 2px;
-  background: #cbd5e1;
+.column-offset {
+  margin-top: 0;
 }
 
-.stop {
-  position: relative;
+.card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 14px;
-  padding: 16px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.stop::before {
+.card:hover {
+  transform: translateY(-3px);
+  border-color: #7dd3fc;
+  box-shadow: 0 10px 24px rgba(125, 211, 252, 0.25);
+}
+
+.card-image,
+.card-tall .card-image {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #e0f2fe;
+}
+
+.card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.03);
+}
+
+.card-image::after {
   content: "";
   position: absolute;
-  left: -24px;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: #0d9488;
-  border: 3px solid #f4f6f9;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.22);
+  pointer-events: none;
 }
 
-.stop-left {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.step-num {
-  min-width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: #ccfbf1;
-  color: #0d9488;
-  font-weight: 700;
-  font-size: 0.88rem;
-  display: grid;
-  place-items: center;
-}
-
-.stop-title {
+.card-title {
+  position: absolute;
+  left: 18px;
+  bottom: 14px;
   margin: 0;
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 1.45rem;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #ffffff;
+  z-index: 2;
 }
 
-.stop-sub {
-  margin: 2px 0 0;
+.card-title.title-dark {
+  color: #111827;
+}
+
+.card-image:has(.title-dark)::after {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.card-caption {
+  margin: 0;
+  padding: 13px 18px;
   font-size: 0.88rem;
+  font-weight: 700;
+  color: #6b7280;
+  background: #ffffff;
+  border-top: 1px solid #f3f4f6;
+}
+
+.card.card-overlay {
+  min-height: auto;
+  justify-content: flex-start;
+  background: #ffffff;
+}
+
+.card.card-overlay .card-image {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 220px;
+}
+
+.card.card-overlay .card-title {
+  position: absolute;
+  left: 18px;
+  bottom: 14px;
+  padding: 0;
+}
+
+.card.card-overlay .card-caption {
+  position: static;
+  background: #ffffff;
+  border-top: 1px solid #f3f4f6;
+  padding: 13px 18px;
   color: #6b7280;
 }
 
-.badge {
-  padding: 5px 10px;
-  border-radius: 8px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  white-space: nowrap;
+.sparkle {
+  display: none;
 }
 
-.b-food { background: #fef3c7; color: #92400e; }
-.b-act { background: #e0f2fe; color: #075985; }
-.b-stay { background: #ede9fe; color: #5b21b6; }
-.b-cafe { background: #dcfce7; color: #166534; }
-.b-home { background: #f3f4f6; color: #374151; }
+@media (max-width: 860px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
 
-.nav-footer {
-  margin-top: 32px;
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.nav-btn {
-  text-decoration: none;
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  color: #111827;
-  padding: 12px 18px;
-  border-radius: 10px;
-  font-weight: 600;
-  font-size: 0.92rem;
-}
-
-.nav-btn:hover {
-  border-color: #0d9488;
-  color: #0d9488;
-}
-
-/* 공주 */
-body.theme-gongju .hero {
-  background: linear-gradient(135deg, #b45309 0%, #d97706 65%, #fbbf24 100%);
-  box-shadow: 0 12px 28px rgba(217, 119, 6, 0.18);
-}
-body.theme-gongju .tag {
-  background: rgba(255, 255, 255, 0.22);
-}
-body.theme-gongju .hero p {
-  opacity: 0.95;
-}
-body.theme-gongju .stop::before {
-  background: #d97706;
-}
-body.theme-gongju .step-num {
-  background: #fef3c7;
-  color: #d97706;
-}
-body.theme-gongju .nav-btn:hover {
-  border-color: #d97706;
-  color: #d97706;
-}
-
-/* 수원 */
-body.theme-suwon .hero {
-  background: linear-gradient(135deg, #3730a3 0%, #4f46e5 65%, #818cf8 100%);
-  box-shadow: 0 12px 28px rgba(79, 70, 229, 0.18);
-}
-body.theme-suwon .hero p {
-  opacity: 0.94;
-}
-body.theme-suwon .stop::before {
-  background: #4f46e5;
-}
-body.theme-suwon .step-num {
-  background: #e0e7ff;
-  color: #4f46e5;
-}
-body.theme-suwon .nav-btn:hover {
-  border-color: #4f46e5;
-  color: #4f46e5;
-}
-
-/* 여수 */
-body.theme-yeosu .hero {
-  background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
-  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
-}
-body.theme-yeosu .stop::before {
-  background: #0284c7;
-}
-body.theme-yeosu .step-num {
-  background: #e0f2fe;
-  color: #0284c7;
-}
-body.theme-yeosu .nav-btn:hover {
-  border-color: #0284c7;
-  color: #0284c7;
+  .column-offset {
+    margin-top: 0;
+  }
 }
