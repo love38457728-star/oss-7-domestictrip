@@ -1,4 +1,4 @@
-* {
+*, *::before, *::after {
   box-sizing: border-box;
 }
 
@@ -10,6 +10,7 @@ body {
   line-height: 1.55;
 }
 
+/* ===== 지역/코스 상세 페이지 ===== */
 .wrap {
   max-width: 860px;
   margin: 0 auto;
@@ -248,4 +249,158 @@ body.theme-yeosu .step-num {
 body.theme-yeosu .nav-btn:hover {
   border-color: #0284c7;
   color: #0284c7;
+}
+
+/* ===== 메인 페이지 (국내 여행지 추천) ===== */
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 44px 24px 64px;
+}
+
+.page-title {
+  margin: 0 0 36px;
+  font-family: "Noto Sans KR", "Pretendard", sans-serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #111827;
+  text-align: center;
+}
+
+.page .card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.page .column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page .column-offset {
+  margin-top: 0;
+}
+
+.page .card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.page .card:hover {
+  transform: translateY(-3px);
+  border-color: #7dd3fc;
+  box-shadow: 0 10px 24px rgba(125, 211, 252, 0.25);
+}
+
+.page .card-image,
+.page .card-tall .card-image {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #e0f2fe;
+}
+
+.page .card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.page .card:hover .card-image img {
+  transform: scale(1.03);
+}
+
+.page .card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.22);
+  pointer-events: none;
+}
+
+.page .card-title {
+  position: absolute;
+  left: 18px;
+  bottom: 14px;
+  margin: 0;
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 1.45rem;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.page .card-title.title-dark {
+  color: #111827;
+}
+
+.page .card-image:has(.title-dark)::after {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.page .card-caption {
+  margin: 0;
+  padding: 13px 18px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #6b7280;
+  background: #ffffff;
+  border-top: 1px solid #f3f4f6;
+}
+
+.page .card.card-overlay {
+  min-height: auto;
+  justify-content: flex-start;
+  background: #ffffff;
+}
+
+.page .card.card-overlay .card-image {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 220px;
+}
+
+.page .card.card-overlay .card-title {
+  position: absolute;
+  left: 18px;
+  bottom: 14px;
+  padding: 0;
+}
+
+.page .card.card-overlay .card-caption {
+  position: static;
+  background: #ffffff;
+  border-top: 1px solid #f3f4f6;
+  padding: 13px 18px;
+  color: #6b7280;
+}
+
+.page .sparkle {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .page .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page .column-offset {
+    margin-top: 0;
+  }
 }
