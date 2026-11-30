@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Pretendard", system-ui, -apple-system, sans-serif;
+  background: #f4f6f9;
+  color: #111827;
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #6b7280;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.back-link:hover {
+  color: #111827;
+}
+
+/* 기본(강릉) */
+.hero {
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 65%, #2dd4bf 100%);
+  color: #fff;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 28px rgba(13, 148, 136, 0.18);
+}
+
+.tag {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 1.85rem;
+}
+
+.hero p {
+  margin: 0;
+  opacity: 0.92;
+  font-size: 0.98rem;
+}
+
+.route-strip {
+  margin-top: 18px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px 20px;
+  font-size: 0.92rem;
+  color: #6b7280;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.route-strip strong {
+  color: #111827;
+  margin-right: 6px;
+}
+
+.timeline {
+  position: relative;
+  margin-top: 28px;
+  padding-left: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: #cbd5e1;
+}
+
+.stop {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.stop::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #0d9488;
+  border: 3px solid #f4f6f9;
+}
+
+.stop-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.step-num {
+  min-width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: #ccfbf1;
+  color: #0d9488;
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: grid;
+  place-items: center;
+}
+
+.stop-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.stop-sub {
+  margin: 2px 0 0;
+  font-size: 0.88rem;
+  color: #6b7280;
+}
+
+.badge {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.b-food { background: #fef3c7; color: #92400e; }
+.b-act { background: #e0f2fe; color: #075985; }
+.b-stay { background: #ede9fe; color: #5b21b6; }
+.b-cafe { background: #dcfce7; color: #166534; }
+.b-home { background: #f3f4f6; color: #374151; }
+
+.nav-footer {
+  margin-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.nav-btn:hover {
+  border-color: #0d9488;
+  color: #0d9488;
+}
+
+/* 공주 */
+body.theme-gongju .hero {
+  background: linear-gradient(135deg, #b45309 0%, #d97706 65%, #fbbf24 100%);
+  box-shadow: 0 12px 28px rgba(217, 119, 6, 0.18);
+}
+body.theme-gongju .tag {
+  background: rgba(255, 255, 255, 0.22);
+}
+body.theme-gongju .hero p {
+  opacity: 0.95;
+}
+body.theme-gongju .stop::before {
+  background: #d97706;
+}
+body.theme-gongju .step-num {
+  background: #fef3c7;
+  color: #d97706;
+}
+body.theme-gongju .nav-btn:hover {
+  border-color: #d97706;
+  color: #d97706;
+}
+
+/* 수원 */
+body.theme-suwon .hero {
+  background: linear-gradient(135deg, #3730a3 0%, #4f46e5 65%, #818cf8 100%);
+  box-shadow: 0 12px 28px rgba(79, 70, 229, 0.18);
+}
+body.theme-suwon .hero p {
+  opacity: 0.94;
+}
+body.theme-suwon .stop::before {
+  background: #4f46e5;
+}
+body.theme-suwon .step-num {
+  background: #e0e7ff;
+  color: #4f46e5;
+}
+body.theme-suwon .nav-btn:hover {
+  border-color: #4f46e5;
+  color: #4f46e5;
+}
+
+/* 여수 */
+body.theme-yeosu .hero {
+  background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
+  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
+}
+body.theme-yeosu .stop::before {
+  background: #0284c7;
+}
+body.theme-yeosu .step-num {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+body.theme-yeosu .nav-btn:hover {
+  border-color: #0284c7;
+  color: #0284c7;
+}
