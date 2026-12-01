@@ -1,228 +1,16 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>아산 온양온천 &amp; 외암민속마을</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Pretendard", system-ui, -apple-system, sans-serif;
-      background: #f4f6f9;
-      color: #111827;
-      line-height: 1.55;
-    }
-
-    .wrap {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 32px 20px 64px;
-    }
-
-    .topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 20px;
-    }
-
-    .back-link {
-      text-decoration: none;
-      color: #6b7280;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .back-link:hover {
-      color: #111827;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #0f766e 0%, #0d9488 65%, #2dd4bf 100%);
-      color: #fff;
-      border-radius: 18px;
-      padding: 28px;
-      box-shadow: 0 12px 28px rgba(13, 148, 136, 0.18);
-    }
-
-    .tag {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.2);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-    }
-
-    .hero h1 {
-      margin: 0 0 8px;
-      font-size: 1.85rem;
-    }
-
-    .hero p {
-      margin: 0;
-      opacity: 0.92;
-      font-size: 0.98rem;
-    }
-
-    .route-strip {
-      margin-top: 18px;
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 14px;
-      padding: 16px 20px;
-      font-size: 0.92rem;
-      color: #6b7280;
-      overflow-x: auto;
-      white-space: nowrap;
-    }
-
-    .route-strip strong {
-      color: #111827;
-      margin-right: 6px;
-    }
-
-    .timeline {
-      position: relative;
-      margin-top: 28px;
-      padding-left: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .timeline::before {
-      content: "";
-      position: absolute;
-      left: 9px;
-      top: 10px;
-      bottom: 10px;
-      width: 2px;
-      background: #cbd5e1;
-    }
-
-    .stop {
-      position: relative;
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 14px;
-      padding: 16px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .stop::before {
-      content: "";
-      position: absolute;
-      left: -24px;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: #0d9488;
-      border: 3px solid #f4f6f9;
-    }
-
-    .stop-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .step-num {
-      min-width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      background: #ccfbf1;
-      color: #0d9488;
-      font-weight: 700;
-      font-size: 0.88rem;
-      display: grid;
-      place-items: center;
-    }
-
-    .stop-title {
-      margin: 0;
-      font-size: 1.05rem;
-      font-weight: 700;
-    }
-
-    .stop-sub {
-      margin: 2px 0 0;
-      font-size: 0.88rem;
-      color: #6b7280;
-    }
-
-    .badge {
-      padding: 5px 10px;
-      border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .b-food { background: #fef3c7; color: #92400e; }
-    .b-act { background: #e0f2fe; color: #075985; }
-    .b-stay { background: #ede9fe; color: #5b21b6; }
-    .b-cafe { background: #dcfce7; color: #166534; }
-    .b-home { background: #f3f4f6; color: #374151; }
-
-    .nav-footer {
-      margin-top: 32px;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .nav-btn {
-      text-decoration: none;
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      color: #111827;
-      padding: 12px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.92rem;
-    }
-
-    .nav-btn:hover {
-      border-color: #0d9488;
-      color: #0d9488;
-    }
-
-    /* 아산 */
-    body.theme-asan .hero {
-      background: linear-gradient(135deg, #be123c 0%, #e11d48 65%, #fb7185 100%);
-      box-shadow: 0 12px 28px rgba(225, 29, 72, 0.18);
-    }
-    body.theme-asan .tag {
-      background: rgba(255, 255, 255, 0.22);
-    }
-    body.theme-asan .hero p {
-      opacity: 0.94;
-    }
-    body.theme-asan .stop::before {
-      background: #e11d48;
-    }
-    body.theme-asan .step-num {
-      background: #ffe4e6;
-      color: #e11d48;
-    }
-    body.theme-asan .nav-btn:hover {
-      border-color: #e11d48;
-      color: #e11d48;
-    }
-  </style>
+  <link rel="stylesheet" href="../css/course.css" />
 </head>
-<body class="theme-asan">
+<body class="pick-hyodo">
   <div class="wrap">
     <div class="topbar">
       <a class="back-link" href="../hyodo.html">← 효도 추천 여행지로 돌아가기</a>
+      <a class="back-link" href="../pr2.html">메인으로</a>
     </div>
 
     <section class="hero">
@@ -232,43 +20,14 @@
     </section>
 
     <div class="route-strip">
-      <strong>추천 동선</strong>
+      <strong>동선 요약</strong>
       외암민속마을 산책 → 마을 입구 장터·식당 점심(연잎밥·파전) → 온양온천 지구 온천욕·족욕
     </div>
 
     <div class="timeline">
-      <div class="stop">
-        <div class="stop-left">
-          <div class="step-num">1</div>
-          <div>
-            <h2 class="stop-title">오전 11시 · 외암민속마을 산책</h2>
-            <p class="stop-sub">실제 주민이 거주하는 돌담길과 전통 한옥을 거닐며 옛 정취 감상 · 흙길·돌길용 편한 신발 권장</p>
-          </div>
-        </div>
-        <span class="badge b-act">산책·탐방</span>
-      </div>
-
-      <div class="stop">
-        <div class="stop-left">
-          <div class="step-num">2</div>
-          <div>
-            <h2 class="stop-title">오후 1시 · 마을 입구 장터 및 인근 식당 점심</h2>
-            <p class="stop-sub">연잎밥·파전 등 부담 없고 든든한 한식 식사</p>
-          </div>
-        </div>
-        <span class="badge b-food">식사</span>
-      </div>
-
-      <div class="stop">
-        <div class="stop-left">
-          <div class="step-num">3</div>
-          <div>
-            <h2 class="stop-title">오후 3시 · 온양온천 지구 온천욕 및 족욕</h2>
-            <p class="stop-sub">따뜻한 온천수로 여독 해소 · 온천 이용 전 충분한 수분 섭취 권장</p>
-          </div>
-        </div>
-        <span class="badge b-stay">온천·휴식</span>
-      </div>
+      <div class="stop"><div class="stop-left"><span class="step-num">01</span><div><h2 class="stop-title">오전 11시 · 외암민속마을 산책</h2><p class="stop-sub">실제 주민이 거주하는 돌담길과 전통 한옥을 거닐며 옛 정취 감상 · 흙길·돌길용 편한 신발 권장</p></div></div><span class="badge b-act">산책·탐방</span></div>
+      <div class="stop"><div class="stop-left"><span class="step-num">02</span><div><h2 class="stop-title">오후 1시 · 마을 입구 장터 및 인근 식당 점심</h2><p class="stop-sub">연잎밥·파전 등 부담 없고 든든한 한식 식사</p></div></div><span class="badge b-food">식사</span></div>
+      <div class="stop"><div class="stop-left"><span class="step-num">03</span><div><h2 class="stop-title">오후 3시 · 온양온천 지구 온천욕 및 족욕</h2><p class="stop-sub">따뜻한 온천수로 여독 해소 · 온천 이용 전 충분한 수분 섭취 권장</p></div></div><span class="badge b-stay">온천·휴식</span></div>
     </div>
 
     <div class="nav-footer">

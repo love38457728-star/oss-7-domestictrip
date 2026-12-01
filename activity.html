@@ -2,46 +2,48 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>액티비티 추천 여행지</title>
-  <style>
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      max-width: 800px;
-      margin-top: 20px;
-    }
-    .card {
-      display: block;
-      text-decoration: none;
-      color: inherit;
-      border: 1px solid #d0d7de;
-      border-radius: 12px;
-      padding: 20px;
-    }
-  </style>
+  <link rel="stylesheet" href="css/course.css">
 </head>
-<body>
-  <a href="pr2.html">← 메인으로 돌아가기</a>
-  <h1>액티비티 추천 여행지 4선</h1>
+<body class="pick-activity">
+  <div class="theme-wrap">
+    <div class="theme-topbar">
+      <a class="back-link" href="pr2.html">← 메인으로 돌아가기</a>
+    </div>
 
-  <div class="card-grid">
-    <a class="card" href="activity/activity-yeosu.html">
-      <h2>1. 여수 유월드 루지 테마파크</h2>
-      <p>시원한 바닷바람을 맞으며 스릴 넘치는 트랙을 질주하는 역동적인 액티비티</p>
-    </a>
-    <a class="card" href="activity/activity-gangneung.html">
-      <h2>2. 강릉 아라나비 짚라인</h2>
-      <p>푸른 바다 위를 가로지르며 짜릿한 속도감과 해변 풍경을 동시에 즐기는 체험</p>
-    </a>
-    <a class="card" href="activity/activity-gongju.html">
-      <h2>3. 공주 경비행기 체험장</h2>
-      <p>넓게 펼쳐진 금강과 도시 전경을 하늘 위에서 내려다보는 특별한 비행 액티비티</p>
-    </a>
-    <a class="card" href="activity/activity-suwon.html">
-      <h2>4. 수원 바운스 슈퍼파크</h2>
-      <p>날씨와 상관없이 실내에서 트램펄린과 다채로운 스포츠 어트랙션을 즐기는 코스</p>
-    </a>
+    <h1 class="theme-title">액티비티 추천 여행지 4선</h1>
+
+    <div class="theme-grid">
+      <a class="theme-card" href="activity/activity-yeosu.html">
+        <div>
+          <span class="theme-badge">루지 · 해안</span>
+          <h2>1. 여수 유월드 루지 테마파크</h2>
+          <p>시원한 바닷바람을 맞으며 스릴 넘치는 트랙을 질주하는 역동적인 액티비티</p>
+        </div>
+      </a>
+      <a class="theme-card" href="activity/activity-gangneung.html">
+        <div>
+          <span class="theme-badge">짚라인 · 바다</span>
+          <h2>2. 강릉 아라나비 짚라인</h2>
+          <p>푸른 바다 위를 가로지르며 짜릿한 속도감과 해변 풍경을 동시에 즐기는 체험</p>
+        </div>
+      </a>
+      <a class="theme-card" href="activity/activity-gongju.html">
+        <div>
+          <span class="theme-badge">경비행기 · 하늘</span>
+          <h2>3. 공주 경비행기 체험장</h2>
+          <p>넓게 펼쳐진 금강과 도시 전경을 하늘 위에서 내려다보는 특별한 비행 액티비티</p>
+        </div>
+      </a>
+      <a class="theme-card" href="activity/activity-suwon.html">
+        <div>
+          <span class="theme-badge">실내 스포츠 · 트램펄린</span>
+          <h2>4. 수원 바운스 슈퍼파크</h2>
+          <p>날씨와 상관없이 실내에서 트램펄린과 다채로운 스포츠 어트랙션을 즐기는 코스</p>
+        </div>
+      </a>
+    </div>
   </div>
 </body>
 </html>
