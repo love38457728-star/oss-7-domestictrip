@@ -251,6 +251,47 @@ body.theme-yeosu .nav-btn:hover {
   color: #0284c7;
 }
 
+/* 액티비티 테마 내 지역 상세 페이지 블루 통일 */
+body.pick-activity .hero,
+body.pick-activity.theme-gongju .hero,
+body.pick-activity.theme-suwon .hero,
+body.pick-activity.theme-yeosu .hero {
+  background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
+  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
+}
+body.pick-activity .tag,
+body.pick-activity.theme-gongju .tag,
+body.pick-activity.theme-suwon .tag,
+body.pick-activity.theme-yeosu .tag {
+  background: rgba(255, 255, 255, 0.2);
+}
+body.pick-activity .hero p,
+body.pick-activity.theme-gongju .hero p,
+body.pick-activity.theme-suwon .hero p,
+body.pick-activity.theme-yeosu .hero p {
+  opacity: 0.94;
+}
+body.pick-activity .stop::before,
+body.pick-activity.theme-gongju .stop::before,
+body.pick-activity.theme-suwon .stop::before,
+body.pick-activity.theme-yeosu .stop::before {
+  background: #0284c7;
+}
+body.pick-activity .step-num,
+body.pick-activity.theme-gongju .step-num,
+body.pick-activity.theme-suwon .step-num,
+body.pick-activity.theme-yeosu .step-num {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+body.pick-activity .nav-btn:hover,
+body.pick-activity.theme-gongju .nav-btn:hover,
+body.pick-activity.theme-suwon .nav-btn:hover,
+body.pick-activity.theme-yeosu .nav-btn:hover {
+  border-color: #0284c7;
+  color: #0284c7;
+}
+
 /* ===== 메인 페이지 (국내 여행지 추천) ===== */
 .page {
   max-width: 1120px;
