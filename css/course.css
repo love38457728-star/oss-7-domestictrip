@@ -35,7 +35,6 @@ body {
   color: #111827;
 }
 
-/* 기본(강릉) */
 .hero {
   background: linear-gradient(135deg, #0f766e 0%, #0d9488 65%, #2dd4bf 100%);
   color: #fff;
@@ -191,105 +190,90 @@ body {
   color: #0d9488;
 }
 
-/* 공주 */
-body.theme-gongju .hero {
+/* 액티비티 상세 페이지 (블루) */
+body.pick-activity .hero {
+  background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
+  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
+}
+body.pick-activity .hero p {
+  opacity: 0.94;
+}
+body.pick-activity .stop::before {
+  background: #0284c7;
+}
+body.pick-activity .step-num {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+body.pick-activity .nav-btn:hover {
+  border-color: #0284c7;
+  color: #0284c7;
+}
+
+/* 우정 상세 페이지 (노랑) */
+body.pick-friendship .hero {
   background: linear-gradient(135deg, #b45309 0%, #d97706 65%, #fbbf24 100%);
   box-shadow: 0 12px 28px rgba(217, 119, 6, 0.18);
 }
-body.theme-gongju .tag {
+body.pick-friendship .tag {
   background: rgba(255, 255, 255, 0.22);
 }
-body.theme-gongju .hero p {
+body.pick-friendship .hero p {
   opacity: 0.95;
 }
-body.theme-gongju .stop::before {
+body.pick-friendship .stop::before {
   background: #d97706;
 }
-body.theme-gongju .step-num {
+body.pick-friendship .step-num {
   background: #fef3c7;
   color: #d97706;
 }
-body.theme-gongju .nav-btn:hover {
+body.pick-friendship .nav-btn:hover {
   border-color: #d97706;
   color: #d97706;
 }
 
-/* 수원 */
-body.theme-suwon .hero {
-  background: linear-gradient(135deg, #3730a3 0%, #4f46e5 65%, #818cf8 100%);
-  box-shadow: 0 12px 28px rgba(79, 70, 229, 0.18);
+/* 커플 상세 페이지 (핑크) */
+body.pick-couple .hero {
+  background: linear-gradient(135deg, #9d174d 0%, #db2777 65%, #f472b6 100%);
+  box-shadow: 0 12px 28px rgba(219, 39, 119, 0.18);
 }
-body.theme-suwon .hero p {
-  opacity: 0.94;
+body.pick-couple .tag {
+  background: rgba(255, 255, 255, 0.22);
 }
-body.theme-suwon .stop::before {
-  background: #4f46e5;
+body.pick-couple .hero p {
+  opacity: 0.95;
 }
-body.theme-suwon .step-num {
-  background: #e0e7ff;
-  color: #4f46e5;
+body.pick-couple .stop::before {
+  background: #db2777;
 }
-body.theme-suwon .nav-btn:hover {
-  border-color: #4f46e5;
-  color: #4f46e5;
+body.pick-couple .step-num {
+  background: #fce7f3;
+  color: #db2777;
 }
-
-/* 여수 */
-body.theme-yeosu .hero {
-  background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
-  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
-}
-body.theme-yeosu .stop::before {
-  background: #0284c7;
-}
-body.theme-yeosu .step-num {
-  background: #e0f2fe;
-  color: #0284c7;
-}
-body.theme-yeosu .nav-btn:hover {
-  border-color: #0284c7;
-  color: #0284c7;
+body.pick-couple .nav-btn:hover {
+  border-color: #db2777;
+  color: #db2777;
 }
 
-/* 액티비티 테마 내 지역 상세 페이지 블루 통일 */
-body.pick-activity .hero,
-body.pick-activity.theme-gongju .hero,
-body.pick-activity.theme-suwon .hero,
-body.pick-activity.theme-yeosu .hero {
-  background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
-  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
+/* 효도 상세 페이지 (초록) */
+body.pick-hyodo .hero {
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 65%, #2dd4bf 100%);
+  box-shadow: 0 12px 28px rgba(13, 148, 136, 0.18);
 }
-body.pick-activity .tag,
-body.pick-activity.theme-gongju .tag,
-body.pick-activity.theme-suwon .tag,
-body.pick-activity.theme-yeosu .tag {
-  background: rgba(255, 255, 255, 0.2);
-}
-body.pick-activity .hero p,
-body.pick-activity.theme-gongju .hero p,
-body.pick-activity.theme-suwon .hero p,
-body.pick-activity.theme-yeosu .hero p {
+body.pick-hyodo .hero p {
   opacity: 0.94;
 }
-body.pick-activity .stop::before,
-body.pick-activity.theme-gongju .stop::before,
-body.pick-activity.theme-suwon .stop::before,
-body.pick-activity.theme-yeosu .stop::before {
-  background: #0284c7;
+body.pick-hyodo .stop::before {
+  background: #0d9488;
 }
-body.pick-activity .step-num,
-body.pick-activity.theme-gongju .step-num,
-body.pick-activity.theme-suwon .step-num,
-body.pick-activity.theme-yeosu .step-num {
-  background: #e0f2fe;
-  color: #0284c7;
+body.pick-hyodo .step-num {
+  background: #ccfbf1;
+  color: #0d9488;
 }
-body.pick-activity .nav-btn:hover,
-body.pick-activity.theme-gongju .nav-btn:hover,
-body.pick-activity.theme-suwon .nav-btn:hover,
-body.pick-activity.theme-yeosu .nav-btn:hover {
-  border-color: #0284c7;
-  color: #0284c7;
+body.pick-hyodo .nav-btn:hover {
+  border-color: #0d9488;
+  color: #0d9488;
 }
 
 /* ===== 메인 페이지 (국내 여행지 추천) ===== */
@@ -322,10 +306,6 @@ body.pick-activity.theme-yeosu .nav-btn:hover {
   gap: 24px;
 }
 
-.page .column-offset {
-  margin-top: 0;
-}
-
 .page .card {
   display: flex;
   flex-direction: column;
@@ -344,8 +324,7 @@ body.pick-activity.theme-yeosu .nav-btn:hover {
   box-shadow: 0 10px 24px rgba(125, 211, 252, 0.25);
 }
 
-.page .card-image,
-.page .card-tall .card-image {
+.page .card-image {
   position: relative;
   width: 100%;
   height: 220px;
@@ -404,45 +383,9 @@ body.pick-activity.theme-yeosu .nav-btn:hover {
   border-top: 1px solid #f3f4f6;
 }
 
-.page .card.card-overlay {
-  min-height: auto;
-  justify-content: flex-start;
-  background: #ffffff;
-}
-
-.page .card.card-overlay .card-image {
-  position: relative;
-  inset: auto;
-  width: 100%;
-  height: 220px;
-}
-
-.page .card.card-overlay .card-title {
-  position: absolute;
-  left: 18px;
-  bottom: 14px;
-  padding: 0;
-}
-
-.page .card.card-overlay .card-caption {
-  position: static;
-  background: #ffffff;
-  border-top: 1px solid #f3f4f6;
-  padding: 13px 18px;
-  color: #6b7280;
-}
-
-.page .sparkle {
-  display: none;
-}
-
 @media (max-width: 860px) {
   .page .card-grid {
     grid-template-columns: 1fr;
-  }
-
-  .page .column-offset {
-    margin-top: 0;
   }
 }
 
