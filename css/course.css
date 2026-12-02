@@ -25,6 +25,7 @@ body {
 }
 
 .back-link {
+  display: inline-block;
   text-decoration: none;
   color: #6b7280;
   font-weight: 600;
@@ -210,6 +211,29 @@ body.pick-activity .nav-btn:hover {
   color: #0284c7;
 }
 
+/* 관광 상세 페이지 (오렌지) */
+body.pick-tour .hero {
+  background: linear-gradient(135deg, #c2410c 0%, #ea580c 65%, #fb923c 100%);
+  box-shadow: 0 12px 28px rgba(234, 88, 12, 0.18);
+}
+body.pick-tour .tag {
+  background: rgba(255, 255, 255, 0.22);
+}
+body.pick-tour .hero p {
+  opacity: 0.94;
+}
+body.pick-tour .stop::before {
+  background: #ea580c;
+}
+body.pick-tour .step-num {
+  background: #ffedd5;
+  color: #c2410c;
+}
+body.pick-tour .nav-btn:hover {
+  border-color: #ea580c;
+  color: #ea580c;
+}
+
 /* 우정 상세 페이지 (노랑) */
 body.pick-friendship .hero {
   background: linear-gradient(135deg, #b45309 0%, #d97706 65%, #fbbf24 100%);
@@ -274,6 +298,29 @@ body.pick-hyodo .step-num {
 body.pick-hyodo .nav-btn:hover {
   border-color: #0d9488;
   color: #0d9488;
+}
+
+/* 힐링 상세 페이지 (퍼플) */
+body.pick-healing .hero {
+  background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 65%, #a78bfa 100%);
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.18);
+}
+body.pick-healing .tag {
+  background: rgba(255, 255, 255, 0.22);
+}
+body.pick-healing .hero p {
+  opacity: 0.94;
+}
+body.pick-healing .stop::before {
+  background: #7c3aed;
+}
+body.pick-healing .step-num {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+body.pick-healing .nav-btn:hover {
+  border-color: #7c3aed;
+  color: #7c3aed;
 }
 
 /* ===== 메인 페이지 (국내 여행지 추천) ===== */
@@ -426,6 +473,13 @@ body.pick-hyodo .nav-btn:hover {
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.theme-card > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+
 .theme-card:hover {
   transform: translateY(-3px);
 }
@@ -468,6 +522,19 @@ body.pick-activity .theme-card:hover h2 {
   color: #0284c7;
 }
 
+/* --- 관광 테마 --- */
+body.pick-tour .theme-badge {
+  background: #ffedd5;
+  color: #c2410c;
+}
+body.pick-tour .theme-card:hover {
+  border-color: #ea580c;
+  box-shadow: 0 10px 24px rgba(234, 88, 12, 0.12);
+}
+body.pick-tour .theme-card:hover h2 {
+  color: #ea580c;
+}
+
 /* --- 우정 테마 --- */
 body.pick-friendship .theme-badge {
   background: #fef3c7;
@@ -505,6 +572,19 @@ body.pick-hyodo .theme-card:hover {
 }
 body.pick-hyodo .theme-card:hover h2 {
   color: #0d9488;
+}
+
+/* --- 힐링 테마 --- */
+body.pick-healing .theme-badge {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+body.pick-healing .theme-card:hover {
+  border-color: #7c3aed;
+  box-shadow: 0 10px 24px rgba(124, 58, 237, 0.12);
+}
+body.pick-healing .theme-card:hover h2 {
+  color: #7c3aed;
 }
 
 @media (max-width: 720px) {

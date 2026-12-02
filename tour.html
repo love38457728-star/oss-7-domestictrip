@@ -2,42 +2,47 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>관광 추천 여행지</title>
-  <style>
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      max-width: 800px;
-      margin-top: 20px;
-    }
-    .card {
-      border: 1px solid #d0d7de;
-      border-radius: 12px;
-      padding: 20px;
-    }
-  </style>
+  <link rel="stylesheet" href="css/course.css">
 </head>
-<body>
-  <a href="pr2.html">← 메인으로 돌아가기</a>
-  <h1>관광 추천 여행지 4선</h1>
+<body class="pick-tour">
+  <div class="theme-wrap">
+    <div class="theme-topbar">
+      <a class="back-link" href="pr2.html">← 메인으로 돌아가기</a>
+    </div>
 
-  <div class="card-grid">
-    <a class="card" href="tour/tour-seoul.html">
-      <h2>1. 서울</h2>
-      <p>경복궁, 남산서울타워</p>
-    </div>
-    <a class="card" href="tour/tour-busan.html">
-      <h2>2. 부산</h2>
-      <p>해운대해수욕장, 감천문화마을</p>
-    </div>
-    <a class="card" href="tour/tour-gyeongju.html">
-      <h2>3. 경주</h2>
-      <p>첨성대, 황리단길</p>
-    </div>
-    <a class="card" href="tour/tour-suwon.html">
-      <h2>4. 수원</h2>
-      <p>수원화성, 행리단길</p>
+    <h1 class="theme-title">관광 추천 여행지 4선</h1>
+
+    <div class="theme-grid">
+      <a class="theme-card" href="tour/tour-seoul.html">
+        <div>
+          <span class="theme-badge">명소 투어</span>
+          <h2>1. 서울</h2>
+          <p>경복궁, 남산서울타워</p>
+        </div>
+      </a>
+      <a class="theme-card" href="tour/tour-busan.html">
+        <div>
+          <span class="theme-badge">역사 · 문화</span>
+          <h2>2. 부산</h2>
+          <p>해운대해수욕장, 감천문화마을</p>
+        </div>
+      </a>
+      <a class="theme-card" href="tour/tour-gyeongju.html">
+        <div>
+          <span class="theme-badge">전망 · 산책</span>
+          <h2>3. 경주</h2>
+          <p>첨성대, 황리단길</p>
+        </div>
+      </a>
+      <a class="theme-card" href="tour/tour-suwon.html">
+        <div>
+          <span class="theme-badge">야경 · 미식</span>
+          <h2>4. 수원</h2>
+          <p>수원화성, 행리단길</p>
+        </div>
+      </a>
     </div>
   </div>
 </body>

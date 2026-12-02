@@ -2,42 +2,47 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>힐링 추천 여행지</title>
-  <style>
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      max-width: 800px;
-      margin-top: 20px;
-    }
-    .card {
-      border: 1px solid #d0d7de;
-      border-radius: 12px;
-      padding: 20px;
-    }
-  </style>
+  <link rel="stylesheet" href="css/course.css">
 </head>
-<body>
-  <a href="pr2.html">← 메인으로 돌아가기</a>
-  <h1>힐링 추천 여행지 4선</h1>
+<body class="pick-healing">
+  <div class="theme-wrap">
+    <div class="theme-topbar">
+      <a class="back-link" href="pr2.html">← 메인으로 돌아가기</a>
+    </div>
 
-  <div class="card-grid">
-    <a class="card" href="healing/healing-danyang.html">
-      <h2>1. 단양</h2>
-      <p>담양강 잔도, 도담삼봉</p>
-    </div>
-    <a class="card" href="healing/healing-Suncheon.html">
-      <h2>2. 순천</h2>
-      <p>순천만습지, 선암사</p>
-    </div>
-    <a class="card" href="healing/healing-andong.html">
-      <h2>3. 안동</h2>
-      <p>월영교, 예끼마을</p>
-    </div>
-    <a class="card" href="healing/healing-damyang.html">
-      <h2>4. 담양</h2>
-      <p>죽녹원, 담양관방제림</p>
+    <h1 class="theme-title">힐링 추천 여행지 4선</h1>
+
+    <div class="theme-grid">
+      <a class="theme-card" href="healing/healing-danyang.html">
+        <div>
+          <span class="theme-badge">단양강 · 기암절벽</span>
+          <h2>1. 단양</h2>
+          <p>단양강 잔도, 도담삼봉</p>
+        </div>
+      </a>
+      <a class="theme-card" href="healing/healing-Suncheon.html">
+        <div>
+          <span class="theme-badge">습지 · 사찰 산책</span>
+          <h2>2. 순천</h2>
+          <p>순천만습지, 선암사</p>
+        </div>
+      </a>
+      <a class="theme-card" href="healing/healing-andong.html">
+        <div>
+          <span class="theme-badge">강변 야경 · 벽화마을</span>
+          <h2>3. 안동</h2>
+          <p>월영교, 예끼마을</p>
+        </div>
+      </a>
+      <a class="theme-card" href="healing/healing-damyang.html">
+        <div>
+          <span class="theme-badge">대나무 숲 · 가로수길</span>
+          <h2>4. 담양</h2>
+          <p>죽녹원, 담양관방제림</p>
+        </div>
+      </a>
     </div>
   </div>
 </body>
