@@ -191,7 +191,7 @@ body {
   color: #0d9488;
 }
 
-/* 액티비티 상세 페이지 (블루) */
+/* 액티비티 상세 페이지 (스카이 블루) */
 body.pick-activity .hero {
   background: linear-gradient(135deg, #0369a1 0%, #0284c7 65%, #38bdf8 100%);
   box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
@@ -204,17 +204,17 @@ body.pick-activity .stop::before {
 }
 body.pick-activity .step-num {
   background: #e0f2fe;
-  color: #0284c7;
+  color: #075985;
 }
 body.pick-activity .nav-btn:hover {
   border-color: #0284c7;
   color: #0284c7;
 }
 
-/* 관광 상세 페이지 (오렌지) */
+/* 관광 상세 페이지 (딥 틸 #196860) */
 body.pick-tour .hero {
-  background: linear-gradient(135deg, #c2410c 0%, #ea580c 65%, #fb923c 100%);
-  box-shadow: 0 12px 28px rgba(234, 88, 12, 0.18);
+  background: linear-gradient(135deg, #114b45 0%, #196860 65%, #2c968b 100%);
+  box-shadow: 0 12px 28px rgba(25, 104, 96, 0.18);
 }
 body.pick-tour .tag {
   background: rgba(255, 255, 255, 0.22);
@@ -223,21 +223,21 @@ body.pick-tour .hero p {
   opacity: 0.94;
 }
 body.pick-tour .stop::before {
-  background: #ea580c;
+  background: #196860;
 }
 body.pick-tour .step-num {
-  background: #ffedd5;
-  color: #c2410c;
+  background: #cafffa;
+  color: #196860;
 }
 body.pick-tour .nav-btn:hover {
-  border-color: #ea580c;
-  color: #ea580c;
+  border-color: #196860;
+  color: #196860;
 }
 
-/* 우정 상세 페이지 (노랑) */
+/* 우정 상세 페이지 (민트 아쿠아 #7ec4b3) */
 body.pick-friendship .hero {
-  background: linear-gradient(135deg, #b45309 0%, #d97706 65%, #fbbf24 100%);
-  box-shadow: 0 12px 28px rgba(217, 119, 6, 0.18);
+  background: linear-gradient(135deg, #4b9684 0%, #68b3a1 65%, #7ec4b3 100%);
+  box-shadow: 0 12px 28px rgba(126, 196, 179, 0.22);
 }
 body.pick-friendship .tag {
   background: rgba(255, 255, 255, 0.22);
@@ -246,21 +246,21 @@ body.pick-friendship .hero p {
   opacity: 0.95;
 }
 body.pick-friendship .stop::before {
-  background: #d97706;
+  background: #7ec4b3;
 }
 body.pick-friendship .step-num {
-  background: #fef3c7;
-  color: #d97706;
+  background: #e1fff8;
+  color: #4b9684;
 }
 body.pick-friendship .nav-btn:hover {
-  border-color: #d97706;
-  color: #d97706;
+  border-color: #7ec4b3;
+  color: #4b9684;
 }
 
-/* 커플 상세 페이지 (핑크) */
+/* 커플 상세 페이지 (미드나잇 네이비 #191970) */
 body.pick-couple .hero {
-  background: linear-gradient(135deg, #9d174d 0%, #db2777 65%, #f472b6 100%);
-  box-shadow: 0 12px 28px rgba(219, 39, 119, 0.18);
+  background: linear-gradient(135deg, #10104a 0%, #191970 65%, #3b3ba3 100%);
+  box-shadow: 0 12px 28px rgba(25, 25, 112, 0.2);
 }
 body.pick-couple .tag {
   background: rgba(255, 255, 255, 0.22);
@@ -269,41 +269,41 @@ body.pick-couple .hero p {
   opacity: 0.95;
 }
 body.pick-couple .stop::before {
-  background: #db2777;
+  background: #191970;
 }
 body.pick-couple .step-num {
-  background: #fce7f3;
-  color: #db2777;
+  background: #b4b4f6;
+  color: #191970;
 }
 body.pick-couple .nav-btn:hover {
-  border-color: #db2777;
-  color: #db2777;
+  border-color: #191970;
+  color: #191970;
 }
 
-/* 효도 상세 페이지 (초록) */
+/* 효도 상세 페이지 (콘플라워 블루 #6495ED) */
 body.pick-hyodo .hero {
-  background: linear-gradient(135deg, #0f766e 0%, #0d9488 65%, #2dd4bf 100%);
-  box-shadow: 0 12px 28px rgba(13, 148, 136, 0.18);
+  background: linear-gradient(135deg, #3b6cc7 0%, #6495ED 65%, #8bb2f8 100%);
+  box-shadow: 0 12px 28px rgba(100, 149, 237, 0.2);
 }
 body.pick-hyodo .hero p {
   opacity: 0.94;
 }
 body.pick-hyodo .stop::before {
-  background: #0d9488;
+  background: #6495ED;
 }
 body.pick-hyodo .step-num {
-  background: #ccfbf1;
-  color: #0d9488;
+  background: #d2e2ff;
+  color: #3b6cc7;
 }
 body.pick-hyodo .nav-btn:hover {
-  border-color: #0d9488;
-  color: #0d9488;
+  border-color: #6495ED;
+  color: #6495ED;
 }
 
-/* 힐링 상세 페이지 (퍼플) */
+/* 힐링 상세 페이지 (스카이 블루 #2e6277 / #87CEEB) */
 body.pick-healing .hero {
-  background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 65%, #a78bfa 100%);
-  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.18);
+  background: linear-gradient(135deg, #2e6277 0%, #4b8da8 65%, #87CEEB 100%);
+  box-shadow: 0 12px 28px rgba(46, 98, 119, 0.2);
 }
 body.pick-healing .tag {
   background: rgba(255, 255, 255, 0.22);
@@ -312,15 +312,15 @@ body.pick-healing .hero p {
   opacity: 0.94;
 }
 body.pick-healing .stop::before {
-  background: #7c3aed;
+  background: #2e6277;
 }
 body.pick-healing .step-num {
-  background: #ede9fe;
-  color: #6d28d9;
+  background: #b4eaff;
+  color: #2e6277;
 }
 body.pick-healing .nav-btn:hover {
-  border-color: #7c3aed;
-  color: #7c3aed;
+  border-color: #87CEEB;
+  color: #2e6277;
 }
 
 /* ===== 메인 페이지 (국내 여행지 추천) ===== */
@@ -516,7 +516,7 @@ body.pick-activity .theme-badge {
 }
 body.pick-activity .theme-card:hover {
   border-color: #0284c7;
-  box-shadow: 0 10px 24px rgba(2, 132, 199, 0.12);
+  box-shadow: 0 10px 24px rgba(2, 132, 199, 0.14);
 }
 body.pick-activity .theme-card:hover h2 {
   color: #0284c7;
@@ -524,67 +524,67 @@ body.pick-activity .theme-card:hover h2 {
 
 /* --- 관광 테마 --- */
 body.pick-tour .theme-badge {
-  background: #ffedd5;
-  color: #c2410c;
+  background: #cafffa;
+  color: #196860;
 }
 body.pick-tour .theme-card:hover {
-  border-color: #ea580c;
-  box-shadow: 0 10px 24px rgba(234, 88, 12, 0.12);
+  border-color: #196860;
+  box-shadow: 0 10px 24px rgba(25, 104, 96, 0.14);
 }
 body.pick-tour .theme-card:hover h2 {
-  color: #ea580c;
+  color: #196860;
 }
 
 /* --- 우정 테마 --- */
 body.pick-friendship .theme-badge {
-  background: #fef3c7;
-  color: #92400e;
+  background: #e1fff8;
+  color: #4b9684;
 }
 body.pick-friendship .theme-card:hover {
-  border-color: #d97706;
-  box-shadow: 0 10px 24px rgba(217, 119, 6, 0.12);
+  border-color: #7ec4b3;
+  box-shadow: 0 10px 24px rgba(126, 196, 179, 0.18);
 }
 body.pick-friendship .theme-card:hover h2 {
-  color: #d97706;
+  color: #4b9684;
 }
 
-/* --- 커플 테마 --- */
+/* --- 커플 테마 목록 --- */
 body.pick-couple .theme-badge {
-  background: #fce7f3;
-  color: #9d174d;
+  background: #b4b4f6;
+  color: #191970;
 }
 body.pick-couple .theme-card:hover {
-  border-color: #db2777;
-  box-shadow: 0 10px 24px rgba(219, 39, 119, 0.12);
+  border-color: #191970;
+  box-shadow: 0 10px 24px rgba(25, 25, 112, 0.14);
 }
 body.pick-couple .theme-card:hover h2 {
-  color: #db2777;
+  color: #191970;
 }
 
-/* --- 효도 테마 --- */
+/* --- 효도 테마 목록 --- */
 body.pick-hyodo .theme-badge {
-  background: #ccfbf1;
-  color: #0f766e;
+  background: #d2e2ff;
+  color: #3b6cc7;
 }
 body.pick-hyodo .theme-card:hover {
-  border-color: #0d9488;
-  box-shadow: 0 10px 24px rgba(13, 148, 136, 0.12);
+  border-color: #6495ED;
+  box-shadow: 0 10px 24px rgba(100, 149, 237, 0.16);
 }
 body.pick-hyodo .theme-card:hover h2 {
-  color: #0d9488;
+  color: #3b6cc7;
 }
 
-/* --- 힐링 테마 --- */
+/* --- 힐링 테마 목록 --- */
 body.pick-healing .theme-badge {
-  background: #ede9fe;
-  color: #6d28d9;
+  background: #b4eaff;
+  color: #2e6277;
 }
 body.pick-healing .theme-card:hover {
-  border-color: #7c3aed;
-  box-shadow: 0 10px 24px rgba(124, 58, 237, 0.12);
+  border-color: #87CEEB;
+  box-shadow: 0 10px 24px rgba(135, 206, 235, 0.22);
 }
 body.pick-healing .theme-card:hover h2 {
-  color: #7c3aed;
+  color: #2e6277;
 }
 
 @media (max-width: 720px) {
