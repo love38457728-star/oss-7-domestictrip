@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>계절별 추천 여행지 - 국내 여행지 추천</title>
+  <link rel="stylesheet" href="season.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 상단 타이틀 영역 -->
+    <header class="page-header">
+      <div class="header-top">
+        <a href="index.html" class="home-link">← 메인으로</a>
+        <span class="season-now">지금 추천 · 겨울 시즌</span>
+      </div>
+      <h1>계절별 추천 여행지</h1>
+      <p>원하는 계절을 선택해 추천 여행지와 일정, 핵심 코스를 한눈에 비교해 보세요.</p>
+    </header>
+
+    <!-- 계절 선택 필터 탭 -->
+    <div class="filter-bar" role="tablist">
+      <button class="filter-btn active" data-season="all">전체 보기</button>
+      <button class="filter-btn" data-season="spring">🌸 봄 (3~5월)</button>
+      <button class="filter-btn" data-season="summer">🌊 여름 (6~8월)</button>
+      <button class="filter-btn" data-season="autumn">🍁 가을 (9~11월)</button>
+      <button class="filter-btn" data-season="winter">❄️ 겨울 (12~2월)</button>
+    </div>
+
+    <!-- 여행지 비교 표 -->
+    <div class="table-wrap">
+      <table class="season-table">
+        <thead>
+          <tr>
+            <th>계절</th>
+            <th>추천 시기</th>
+            <th>여행지</th>
+            <th>추천 일정</th>
+            <th>어울리는 테마</th>
+            <th>핵심 코스 & 포인트</th>
+            <th>상세</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- 봄 -->
+          <tr data-season="spring">
+            <td><span class="season-pill spring">봄</span></td>
+            <td class="month-text">3월 ~ 4월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/gyeongju.jpg" alt="경북 경주" class="place-thumb">
+                <div>
+                  <strong>경북 경주</strong>
+                  <span class="place-sub">벚꽃 산책 · 역사</span>
+                </div>
+              </div>
+            </td>
+            <td>1박 2일</td>
+            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-sight">관광</span></td>
+            <td>보문관광단지 벚꽃길 → 불국사 겹벚꽃</td>
+            <td><a href="hyodo/gyeongju.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+          <tr data-season="spring">
+            <td><span class="season-pill spring">봄</span></td>
+            <td class="month-text">4월 ~ 5월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/damyang.jpg" alt="전남 담양" class="place-thumb">
+                <div>
+                  <strong>전남 담양</strong>
+                  <span class="place-sub">대나무숲 · 힐링</span>
+                </div>
+              </div>
+            </td>
+            <td>1박 2일</td>
+            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-healing">힐링</span></td>
+            <td>죽녹원 산책 → 메타세쿼이아 가로수길</td>
+            <td><a href="hyodo/damyang.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+
+          <!-- 여름 -->
+          <tr data-season="summer">
+            <td><span class="season-pill summer">여름</span></td>
+            <td class="month-text">6월 ~ 7월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/jeju.jpg" alt="제주 우도·성산" class="place-thumb">
+                <div>
+                  <strong>제주 우도·성산</strong>
+                  <span class="place-sub">에메랄드 바다</span>
+                </div>
+              </div>
+            </td>
+            <td>2박 3일</td>
+            <td><span class="badge badge-couple">커플</span> <span class="badge badge-activity">액티비티</span></td>
+            <td>서빈백사 해변 → 성산일출봉 해안 드라이브</td>
+            <td><a href="couple/jeju.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+          <tr data-season="summer">
+            <td><span class="season-pill summer">여름</span></td>
+            <td class="month-text">7월 ~ 8월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/gangneung.jpg" alt="강원 강릉" class="place-thumb">
+                <div>
+                  <strong>강원 강릉</strong>
+                  <span class="place-sub">오션뷰 카페거리</span>
+                </div>
+              </div>
+            </td>
+            <td>1박 2일</td>
+            <td><span class="badge badge-couple">커플</span> <span class="badge badge-friend">우정</span></td>
+            <td>안목해변 카페거리 → 경포해변 야간 산책</td>
+            <td><a href="couple/gangneung.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+
+          <!-- 가을 -->
+          <tr data-season="autumn">
+            <td><span class="season-pill autumn">가을</span></td>
+            <td class="month-text">9월 ~ 10월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/yeosu.jpg" alt="전남 여수" class="place-thumb">
+                <div>
+                  <strong>전남 여수</strong>
+                  <span class="place-sub">해상케이블카 · 야경</span>
+                </div>
+              </div>
+            </td>
+            <td>1박 2일</td>
+            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-couple">커플</span></td>
+            <td>여수 해상케이블카 → 오동도 동백숲길</td>
+            <td><a href="hyodo/yeosu.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+          <tr data-season="autumn">
+            <td><span class="season-pill autumn">가을</span></td>
+            <td class="month-text">10월 ~ 11월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/asan.jpg" alt="충남 아산" class="place-thumb">
+                <div>
+                  <strong>충남 아산</strong>
+                  <span class="place-sub">은행나무길 · 온천</span>
+                </div>
+              </div>
+            </td>
+            <td>당일 / 1박 2일</td>
+            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-healing">힐링</span></td>
+            <td>곡교천 은행나무길 → 외암민속마을 → 온양온천</td>
+            <td><a href="hyodo/asan.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+
+          <!-- 겨울 -->
+          <tr data-season="winter">
+            <td><span class="season-pill winter">겨울</span></td>
+            <td class="month-text">12월 ~ 1월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/busan.jpg" alt="부산 해운대" class="place-thumb">
+                <div>
+                  <strong>부산 해운대</strong>
+                  <span class="place-sub">해변열차 · 빛축제</span>
+                </div>
+              </div>
+            </td>
+            <td>1박 2일</td>
+            <td><span class="badge badge-couple">커플</span> <span class="badge badge-friend">우정</span></td>
+            <td>블루라인파크 해변열차 → 해운대 겨울 바다 야경</td>
+            <td><a href="couple/busan.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+          <tr data-season="winter">
+            <td><span class="season-pill winter">겨울</span></td>
+            <td class="month-text">1월 ~ 2월</td>
+            <td>
+              <div class="place-info">
+                <img src="images/gapyeong.jpg" alt="경기 가평" class="place-thumb">
+                <div>
+                  <strong>경기 가평</strong>
+                  <span class="place-sub">별빛정원 · 스파</span>
+                </div>
+              </div>
+            </td>
+            <td>1박 2일</td>
+            <td><span class="badge badge-couple">커플</span> <span class="badge badge-healing">힐링</span></td>
+            <td>아침고요수목원 오색별빛정원전 → 스파 펜션</td>
+            <td><a href="couple/gapyeong.html" class="detail-btn">코스 보기 →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 계절 필터링 스크립트 -->
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const tableRows = document.querySelectorAll('.season-table tbody tr');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // 버튼 활성화 상태 변경
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const selected = button.getAttribute('data-season');
+
+        // 선택한 계절에 맞는 행만 표시
+        tableRows.forEach(row => {
+          if (selected === 'all' || row.getAttribute('data-season') === selected) {
+            row.style.display = '';
+          } else {
+            row.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
