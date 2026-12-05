@@ -55,12 +55,16 @@ img { max-width: 100%; height: auto; } /* 이미지가 화면 밖으로 넘치�
 .stop-title { margin: 0; font-size: 1.05rem; font-weight: 700; } /* 장소명 */
 .stop-sub { margin: 2px 0 0; font-size: 0.9rem; color: #6b7280; } /* 장소 부가 설명 */
 
-.badge { padding: 5px 10px; border-radius: 8px; font-size: 0.8rem; font-weight: 700; white-space: nowrap; } /* 카테고리 배지 공통 모양 */
-.b-food { background-color: #fef3c7; color: #92400e; } /* 맛집 배지 색 */
-.b-act  { background-color: #e0f2fe; color: #075985; } /* 액티비티 배지 색 */
-.b-stay { background-color: #ede9fe; color: #5b21b6; } /* 숙소 배지 색 */
-.b-cafe { background-color: #dcfce7; color: #166534; } /* 카페 배지 색 */
-.b-home { background-color: #f3f4f6; color: #374151; } /* 귀가/기타 배지 색 */
+.badge {
+  display: inline-block; /* 배지 여백과 줄바꿈 안정화 */
+  padding: 5px 10px; /* 배지 안쪽 여백 */
+  border-radius: 8px; /* 둥근 모서리 */
+  font-size: 0.8rem; /* 글자 크기 */
+  font-weight: 700; /* 굵은 글씨 */
+  white-space: nowrap; /* 배지 텍스트 줄바꿈 방지 */
+  background-color: #e0f2fe; /* 연한 하늘색 배경 */
+  color: #075985; /* 진한 파란색 글씨 */
+}
 
 /* ===== 하단 이동 버튼 ===== */
 .nav-footer { margin-top: 32px; display: flex; justify-content: space-between; gap: 12px; } /* 이전/목록/다음 버튼 가로 배치 */
