@@ -1,7 +1,7 @@
 # 국내 여행(oss-07-domestictrip)
 >테마에 맞는 국내 여행 코스 추천
 
-사이트:
+사이트: https://love38457728-star.github.io/oss-7-domestictrip/
 
 ## 팀원과 역할
 
