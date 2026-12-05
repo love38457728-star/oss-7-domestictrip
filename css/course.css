@@ -135,3 +135,53 @@ body.pick-healing .nav-btn:hover, body.pick-healing .theme-card:hover h2 { color
   .topbar, .nav-footer, .stop { flex-direction: column; align-items: flex-start; } /* 가로 배치 요소를 세로로 쌓음 */
   .page .column, .theme-card { flex-basis: 100%; } /* 열과 카드를 한 줄에 하나씩 꽉 차게 배치 */
 }
+/* ===== 계절별 추천 여행지 페이지 ===== */
+.container { max-width: 1120px; margin: 0 auto; padding: 36px 20px 64px; } /* 페이지 전체 폭 제한 및 가운데 정렬 */
+
+.page-header { margin-bottom: 24px; } /* 상단 제목 영역 아래 여백 */
+.header-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; } /* 상단 링크와 시즌 표시 가로 배치 */
+
+.home-link { text-decoration: none; color: #6b7280; font-weight: 700; font-size: 0.95rem; } /* 메인으로 이동 링크 */
+.home-link:hover { color: #111827; } /* 링크에 마우스 올렸을 때 색 변경 */
+
+.season-now { background-color: #e0f2fe; color: #075985; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; } /* 현재 시즌 알약 뱃지 */
+
+.page-header h1 { margin: 0 0 6px; font-size: 2rem; font-weight: 700; color: #111827; } /* 페이지 큰 제목 */
+.page-header p { margin: 0; font-size: 0.95rem; color: #6b7280; } /* 페이지 안내 문구 */
+
+.table-wrap { width: 100%; overflow-x: auto; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); } /* 표 감싸는 상자 및 가로 스크롤 대비 */
+
+.season-table { width: 100%; border-collapse: collapse; text-align: left; } /* 표 너비 100% 및 테두리 겹침 합치기 */
+.season-table th { background-color: #f8fafc; color: #111827; font-size: 0.9rem; font-weight: 700; padding: 14px 16px; border-bottom: 2px solid #e5e7eb; white-space: nowrap; } /* 표 머리글 스타일 */
+.season-table td { padding: 14px 16px; border-bottom: 1px solid #f1f5f9; font-size: 0.9rem; color: #111827; vertical-align: middle; } /* 표 셀 여백 및 세로 가운데 정렬 */
+
+.season-group-start td { border-top: 2px solid #cbd5e1; } /* 계절이 바뀔 때 위쪽 구분선 강조 */
+
+.season-pill { display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; white-space: nowrap; } /* 계절 표시 뱃지 공통 모양 */
+.spring { background-color: #dcfce7; color: #166534; } /* 봄 뱃지 색 */
+.summer { background-color: #e0f2fe; color: #075985; } /* 여름 뱃지 색 */
+.autumn { background-color: #fef3c7; color: #92400e; } /* 가을 뱃지 색 */
+.winter { background-color: #ede9fe; color: #5b21b6; } /* 겨울 뱃지 색 */
+
+.month-text { white-space: nowrap; color: #6b7280; font-weight: 700; } /* 추천 시기 텍스트 */
+
+.place-info { display: flex; flex-direction: column; gap: 2px; } /* 여행지 이름과 부제목을 세로로 배치 */
+.place-info strong { font-size: 0.98rem; color: #111827; } /* 여행지명 강조 */
+.place-sub { font-size: 0.85rem; color: #6b7280; } /* 여행지 한줄 특징 */
+
+.badge { display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 0.8rem; font-weight: 700; margin: 2px 2px 2px 0; white-space: nowrap; } /* 테마 태그 공통 모양 */
+.badge-hyodo    { background-color: #d2e2ff; color: #3b6cc7; } /* 효도 테마 태그 */
+.badge-sight    { background-color: #cafffa; color: #196860; } /* 관광 테마 태그 */
+.badge-healing  { background-color: #b4eaff; color: #2e6277; } /* 힐링 테마 태그 */
+.badge-couple   { background-color: #b4b4f6; color: #191970; } /* 커플 테마 태그 */
+.badge-activity { background-color: #e0f2fe; color: #075985; } /* 액티비티 테마 태그 */
+.badge-friend   { background-color: #e1fff8; color: #4b9684; } /* 우정 테마 태그 */
+
+.detail-btn { display: inline-block; text-decoration: none; background-color: #ffffff; border: 1px solid #cbd5e1; color: #111827; padding: 7px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 700; white-space: nowrap; } /* 코스 보기 버튼 */
+.detail-btn:hover { background-color: #f1f5f9; border-color: #0d9488; color: #0d9488; } /* 코스 보기 버튼 호버 효과 */
+
+/* ===== 계절 페이지 반응형 (768px 이하 화면) ===== */
+@media (max-width: 768px) {
+  .page-header h1 { font-size: 1.5rem; } /* 모바일에서 제목 크기 축소 */
+  .header-top { flex-direction: column; align-items: flex-start; gap: 8px; } /* 모바일에서 상단 항목 세로 배치 */
+}
