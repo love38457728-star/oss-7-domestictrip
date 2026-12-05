@@ -15,9 +15,9 @@ img { max-width: 100%; height: auto; } /* 이미지가 화면 밖으로 넘치�
 /* ===== 상세 페이지 및 테마 목록 공통 영역 ===== */
 .wrap, .theme-wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; } /* 내용 폭 제한 및 가로 가운데 정렬 */
 .topbar, .theme-topbar { margin-bottom: 20px; } /* 상단 영역 아래 여백 */
-.topbar { display: flex; justify-content: space-between; align-items: center; } /* 좌우 끝 배치 및 세로 가운데 정렬 */
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; } /* 좌우 끝 배치 및 세로 가운데 정렬 */
 
-.back-link { display: inline-block; text-decoration: none; color: #6b7280; font-weight: 700; font-size: 0.95rem; } /* 뒤로가기 링크 기본 스타일 */
+.back-link { display: inline-block; text-decoration: none; color: #6b7280; font-weight: 700; font-size: 0.95rem; white-space: nowrap; flex-shrink: 0; } /* 뒤로가기 링크 기본 스타일 */
 .back-link:hover { color: #111827; } /* 마우스 올렸을 때 글자색 진하게 */
 
 /* ===== 상단 히어로 배너 ===== */
@@ -67,8 +67,8 @@ img { max-width: 100%; height: auto; } /* 이미지가 화면 밖으로 넘치�
 }
 
 /* ===== 하단 이동 버튼 ===== */
-.nav-footer { margin-top: 32px; display: flex; justify-content: space-between; gap: 12px; } /* 이전/목록/다음 버튼 가로 배치 */
-.nav-btn { text-decoration: none; background-color: #ffffff; border: 1px solid #e5e7eb; color: #111827; padding: 12px 18px; border-radius: 10px; font-weight: 700; font-size: 0.9rem; } /* 버튼 모양 */
+.nav-footer { margin-top: 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px; } /* 이전/목록/다음 버튼 가로 배치 */
+.nav-btn { text-decoration: none; background-color: #ffffff; border: 1px solid #e5e7eb; color: #111827; padding: 12px 18px; border-radius: 10px; font-weight: 700; font-size: 0.9rem; white-space: nowrap; flex-shrink: 0; } /* 버튼 모양 */
 .nav-btn:hover { border-color: #0d9488; color: #0d9488; } /* 버튼 호버 시 포인트 색 */
 
 /* ===== 메인 페이지 카드 그리드 ===== */
@@ -136,7 +136,10 @@ body.pick-healing .nav-btn:hover, body.pick-healing .theme-card:hover h2 { color
 /* ===== 반응형 (768px 이하 화면) ===== */
 @media (max-width: 768px) {
   .page-title { font-size: 1.5rem; } /* 모바일에서 제목 크기 축소 */
-  .topbar, .nav-footer, .stop { flex-direction: column; align-items: flex-start; } /* 가로 배치 요소를 세로로 쌓음 */
+  .stop { flex-direction: column; align-items: flex-start; } /* 코스는 세로로 쌓음 */
+  .topbar { flex-direction: row; justify-content: space-between; align-items: center; } /* 상단 바 가로 유지 */
+  .nav-footer { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; } /* 하단 버튼 가로 배치 유지 및 줄바꿈 허용 */
+  .nav-btn { padding: 10px 14px; font-size: 0.85rem; } /* 모바일 버튼 크기 조정 */
   .page .column, .theme-card { flex-basis: 100%; } /* 열과 카드를 한 줄에 하나씩 꽉 차게 배치 */
 }
 
@@ -144,12 +147,12 @@ body.pick-healing .nav-btn:hover, body.pick-healing .theme-card:hover h2 { color
 .container { max-width: 1120px; margin: 0 auto; padding: 36px 20px 64px; } /* 페이지 전체 폭 제한 및 가운데 정렬 */
 
 .page-header { margin-bottom: 24px; } /* 상단 제목 영역 아래 여백 */
-.header-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; } /* 상단 링크와 시즌 표시 가로 배치 */
+.header-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; } /* 상단 링크와 시즌 표시 가로 배치 */
 
-.home-link { text-decoration: none; color: #6b7280; font-weight: 700; font-size: 0.95rem; } /* 메인으로 이동 링크 */
+.home-link { text-decoration: none; color: #6b7280; font-weight: 700; font-size: 0.95rem; margin-left: auto; flex-shrink: 0; white-space: nowrap; } /* 메인으로 이동 링크 오른쪽 고정 */
 .home-link:hover { color: #111827; } /* 링크에 마우스 올렸을 때 색 변경 */
 
-.season-now { background-color: #e0f2fe; color: #075985; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; } /* 현재 시즌 알약 뱃지 */
+.season-now { background-color: #e0f2fe; color: #075985; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; white-space: nowrap; } /* 현재 시즌 알약 뱃지 */
 
 .page-header h1 { margin: 0 0 6px; font-size: 2rem; font-weight: 700; color: #111827; } /* 페이지 큰 제목 */
 .page-header p { margin: 0; font-size: 0.95rem; color: #6b7280; } /* 페이지 안내 문구 */
