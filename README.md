@@ -18,7 +18,18 @@
 - 이슈 → 브랜치 → PR → 리뷰 1명 승인 → 병합
 
 ## 출처 · AI 활용 내역
-- 사진:
+- 사진: 힐링 https://unsplash.com/ko/%EC%82%AC%EC%A7%84/foggy-mountain-summit-1Z2niiBPg5A?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink
+
+관광 https://unsplash.com/ko/%EC%82%AC%EC%A7%84/foggy-mountain-summit-1Z2niiBPg5A?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink
+
+효도 https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EB%B0%A9%ED%8C%8C%EC%A0%9C-%EC%98%86%EC%97%90-%EC%84%9C%EC%84%9C-%ED%95%B4%EB%B3%80%EC%9D%84-%EB%B0%94%EB%9D%BC%EB%B3%B4%EA%B3%A0-%EC%9E%88%EB%8A%94-%EB%82%A8%EB%85%80-loTTPqOed7c?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink
+
+커플 https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EC%82%B0-%EC%A0%84%EB%A7%9D%EC%9D%84-%EB%A7%88%EC%A3%BC%EB%B3%B4%EA%B3%A0-%EC%9E%88%EB%8A%94-%EB%B0%94%EC%9C%84%EC%97%90-%EC%95%89%EC%95%84-%EC%9E%88%EB%8A%94-%EC%BB%A4%ED%94%8C-XFPCqcHHTZA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink
+
+우정 https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%B0%94%EB%8B%A4%EB%A5%BC-%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%A9%B0-%EC%86%90%EC%9D%84-%EC%9E%A1%EA%B3%A0-%EC%9E%88%EB%8A%94-%EB%82%A8%EB%85%80-NzUTNfNfJaA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink
+
+액티비티 https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%A7%91%EC%9D%80-%EB%82%A0-%EB%B0%94%EB%8B%A4%EC%97%90%EC%84%9C-%ED%8C%8C%EB%9D%BC-%ED%95%AD%ED%95%B4%ED%95%98%EB%8A%94-%EC%82%AC%EB%9E%8C-YlJaYg1qb9w?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink
+
 - gemini: 
 
 ## 라이선스
