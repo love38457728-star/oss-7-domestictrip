@@ -4,13 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>계절별 추천 여행지 - 국내 여행지 추천</title>
-  <link rel="stylesheet" href="season.css">
-  <style>
-    /* 계절 구역 구분선 강조 */
-    .season-group-start td {
-      border-top: 2px solid #e2e8f0;
-    }
-  </style>
+  <link rel="stylesheet" href="css/course.css">
 </head>
 <body>
   <div class="container">
@@ -21,7 +15,7 @@
         <span class="season-now">지금 추천 · 겨울 시즌</span>
       </div>
       <h1>계절별 추천 여행지</h1>
-      <p>계절별 추천 여행지와 일정, 핵심 코스를 한눈에 비교해 보세요.</p>
+      <p>계절별 추천 여행지와 테마, 핵심 코스를 한눈에 비교해 보세요.</p>
     </header>
 
     <!-- 여행지 비교 표 -->
@@ -32,7 +26,6 @@
             <th>계절</th>
             <th>추천 시기</th>
             <th>여행지</th>
-            <th>추천 일정</th>
             <th>어울리는 테마</th>
             <th>핵심 코스 & 포인트</th>
             <th>상세</th>
@@ -40,126 +33,70 @@
         </thead>
         <tbody>
           <!-- 봄 -->
-          <tr class="season-group-start">
+          <tr class="season-group-start bg-spring">
             <td rowspan="2"><span class="season-pill spring">봄</span></td>
             <td class="month-text">3월 ~ 4월</td>
-            <td>
-              <div class="place-info">
-                  <strong>경북 경주</strong>
-                  <span class="place-sub">벚꽃 산책 · 역사</span>
-                </div>
-              </div>
-            </td>
-            <td>1박 2일</td>
-            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-sight">관광</span></td>
-            <td>보문관광단지 벚꽃길 → 불국사 겹벚꽃</td>
+            <td class="place-name">경북 경주</td>
+            <td>효도, 관광</td>
+            <td class="course-text">보문관광단지 벚꽃길, 불국사 겹벚꽃</td>
             <td><a href="hyodo/hyodo-gyeongju.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
-          <tr>
+          <tr class="bg-spring">
             <td class="month-text">4월 ~ 5월</td>
-            <td>
-              <div class="place-info">
-                  <strong>전남 담양</strong>
-                  <span class="place-sub">대나무숲 · 힐링</span>
-                </div>
-              </div>
-            </td>
-            <td>1박 2일</td>
-            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-healing">힐링</span></td>
-            <td>죽녹원 산책 → 메타세쿼이아 가로수길</td>
+            <td class="place-name">전남 담양</td>
+            <td>효도, 힐링</td>
+            <td class="course-text">죽녹원 산책, 메타세쿼이아 가로수길</td>
             <td><a href="hyodo/hyodo-damyang.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
 
           <!-- 여름 -->
-          <tr class="season-group-start">
+          <tr class="season-group-start bg-summer">
             <td rowspan="2"><span class="season-pill summer">여름</span></td>
             <td class="month-text">6월 ~ 7월</td>
-            <td>
-              <div class="place-info">
-                  <strong>제주 우도·성산</strong>
-                  <span class="place-sub">에메랄드 바다</span>
-                </div>
-              </div>
-            </td>
-            <td>2박 3일</td>
-            <td><span class="badge badge-couple">커플</span> <span class="badge badge-activity">액티비티</span></td>
-            <td>서빈백사 해변 → 성산일출봉 해안 드라이브</td>
+            <td class="place-name">제주 우도·성산</td>
+            <td>커플, 액티비티</td>
+            <td class="course-text">서빈백사 해변, 성산일출봉 해안 드라이브</td>
             <td><a href="couple/couple-jeju.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
-          <tr>
+          <tr class="bg-summer">
             <td class="month-text">7월 ~ 8월</td>
-            <td>
-              <div class="place-info">
-                  <strong>강원 강릉</strong>
-                  <span class="place-sub">오션뷰 카페거리</span>
-                </div>
-              </div>
-            </td>
-            <td>1박 2일</td>
-            <td><span class="badge badge-couple">커플</span> <span class="badge badge-friend">우정</span></td>
-            <td>안목해변 카페거리 → 경포해변 야간 산책</td>
+            <td class="place-name">강원 강릉</td>
+            <td>커플, 우정</td>
+            <td class="course-text">안목해변 카페거리, 경포해변 야간 산책</td>
             <td><a href="couple/couple-gangneung.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
 
           <!-- 가을 -->
-          <tr class="season-group-start">
+          <tr class="season-group-start bg-autumn">
             <td rowspan="2"><span class="season-pill autumn">가을</span></td>
             <td class="month-text">9월 ~ 10월</td>
-            <td>
-              <div class="place-info">
-                  <strong>전남 여수</strong>
-                  <span class="place-sub">해상케이블카 · 야경</span>
-                </div>
-              </div>
-            </td>
-            <td>1박 2일</td>
-            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-couple">커플</span></td>
-            <td>여수 해상케이블카 → 오동도 동백숲길</td>
+            <td class="place-name">전남 여수</td>
+            <td>효도, 커플</td>
+            <td class="course-text">여수 해상케이블카, 오동도 동백숲길</td>
             <td><a href="hyodo/hyodo-yeosu.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
-          <tr>
+          <tr class="bg-autumn">
             <td class="month-text">10월 ~ 11월</td>
-            <td>
-              <div class="place-info">
-                  <strong>충남 아산</strong>
-                  <span class="place-sub">은행나무길 · 온천</span>
-                </div>
-              </div>
-            </td>
-            <td>당일 / 1박 2일</td>
-            <td><span class="badge badge-hyodo">효도</span> <span class="badge badge-healing">힐링</span></td>
-            <td>곡교천 은행나무길 → 외암민속마을 → 온양온천</td>
+            <td class="place-name">충남 아산</td>
+            <td>효도, 힐링</td>
+            <td class="course-text">곡교천 은행나무길, 외암민속마을, 온양온천</td>
             <td><a href="hyodo/hyodo-asan.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
 
           <!-- 겨울 -->
-          <tr class="season-group-start">
+          <tr class="season-group-start bg-winter">
             <td rowspan="2"><span class="season-pill winter">겨울</span></td>
             <td class="month-text">12월 ~ 1월</td>
-            <td>
-              <div class="place-info">
-                  <strong>부산 해운대</strong>
-                  <span class="place-sub">해변열차 · 빛축제</span>
-                </div>
-              </div>
-            </td>
-            <td>1박 2일</td>
-            <td><span class="badge badge-couple">커플</span> <span class="badge badge-friend">우정</span></td>
-            <td>블루라인파크 해변열차 → 해운대 겨울 바다 야경</td>
+            <td class="place-name">부산 해운대</td>
+            <td>커플, 우정</td>
+            <td class="course-text">블루라인파크 해변열차, 해운대 겨울 바다 야경</td>
             <td><a href="couple/couple-busan.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
-          <tr>
+          <tr class="bg-winter">
             <td class="month-text">1월 ~ 2월</td>
-            <td>
-              <div class="place-info">
-                  <strong>경기 가평</strong>
-                  <span class="place-sub">별빛정원 · 스파</span>
-                </div>
-              </div>
-            </td>
-            <td>1박 2일</td>
-            <td><span class="badge badge-couple">커플</span> <span class="badge badge-healing">힐링</span></td>
-            <td>아침고요수목원 오색별빛정원전 → 스파 펜션</td>
+            <td class="place-name">경기 가평</td>
+            <td>커플, 힐링</td>
+            <td class="course-text">아침고요수목원 오색별빛정원전, 스파 펜션</td>
             <td><a href="couple/couple-gapyeong.html" class="detail-btn">코스 보기 →</a></td>
           </tr>
         </tbody>
