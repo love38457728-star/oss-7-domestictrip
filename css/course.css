@@ -139,6 +139,7 @@ body.pick-healing .nav-btn:hover, body.pick-healing .theme-card:hover h2 { color
   .topbar, .nav-footer, .stop { flex-direction: column; align-items: flex-start; } /* 가로 배치 요소를 세로로 쌓음 */
   .page .column, .theme-card { flex-basis: 100%; } /* 열과 카드를 한 줄에 하나씩 꽉 차게 배치 */
 }
+
 /* ===== 계절별 추천 여행지 페이지 ===== */
 .container { max-width: 1120px; margin: 0 auto; padding: 36px 20px 64px; } /* 페이지 전체 폭 제한 및 가운데 정렬 */
 
@@ -187,7 +188,8 @@ body.pick-healing .nav-btn:hover, body.pick-healing .theme-card:hover h2 { color
 /* ===== 계절 페이지 반응형 (768px 이하 화면) ===== */
 @media (max-width: 768px) {
   .page-header h1 { font-size: 1.5rem; } /* 모바일에서 제목 크기 축소 */
-  .header-top { flex-direction: column; align-items: flex-start; gap: 8px; } /* 모바일에서 상단 항목 세로 배치 */
+  .header-top { flex-direction: row; justify-content: space-between; align-items: center; gap: 8px; } /* 모바일에서도 상단 항목 가로 유지 및 양끝 배치 */
+  .home-link { margin-left: auto; flex-shrink: 0; white-space: nowrap; } /* '메인으로' 링크 오른쪽 고정 및 줄바꿈·찌그러짐 방지 */
 }
 
 /* ===== 메인 페이지 계절별 추천 버튼 ===== */
